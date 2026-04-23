@@ -1,2 +1,2 @@
 # Prediksi-customer-churn-e-commerce-KNNmodels
-Analisis data costumer pakai model KNN
+Analisis data costumer menggunakan model KNN
