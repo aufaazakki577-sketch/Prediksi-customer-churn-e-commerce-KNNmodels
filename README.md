@@ -1,2 +1,2 @@
 # Prediksi-customer-churn-e-commerce-KNNmodels
-Analisis data costumer menggunakan model KNN
+Prediksi customer churn menggunakan metode KNN dengan tahapan data cleaning, imputasi missing value, encoding, scaling, penentuan K optimal menggunakan cross-validation, serta evaluasi model menggunakan confusion matrix dan metrik klasifikasi.
